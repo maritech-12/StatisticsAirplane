@@ -1,0 +1,14 @@
+# vamos tentar descobrir ips de sites
+# socket - comunicação entre maquinas
+
+import socket
+site = input('Digite o nome do site - ex:google.com')
+try:
+    ip = socket.gethostbyname(site)
+    #tudo na internet tem um hostname
+    print(ip)
+except socket.gaierror:
+    print('deu erro')
+    
+
+    
